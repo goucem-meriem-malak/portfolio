@@ -20,14 +20,14 @@ nav{display:flex;flex-wrap:wrap;gap:1.4rem}nav a{color:inherit;text-decoration:n
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:2.5rem;text-align:center}.cols ul{list-style:none;padding:0;margin:0}
 .work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:3rem 2rem}
 .featured{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:2rem;align-items:center}
-.cover{position:relative;aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden;border-radius:1.2rem;background:var(--mint);font-size:4rem;margin-bottom:1rem}
+.cover{position:relative;aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden;border-radius:1.2rem;background:var(--mint);font:700 3rem "Bricolage Grotesque",sans-serif;margin-bottom:1rem}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}article:hover img{transform:scale(1.03)}
-.mobile{background:var(--sun)}.ai{background:#dcd3ff}.desktop{background:#c9dcff}
+.mobile{background:var(--sun)}.game{background:#ffd1dc}.ai{background:#dcd3ff}.desktop{background:#c9dcff}
 .tag{font-size:.8rem;border:1px solid;border-radius:99px;padding:.1rem .5rem;margin-left:.5rem}
 #education{text-align:center;background:var(--card)}
 .band{text-align:center;background:var(--ink);color:#fff}.band .btn{background:var(--sun);color:var(--ink);border-color:var(--sun)}
 footer{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;padding-block:2rem}
 dialog{width:min(46rem,92vw);max-height:85vh;border:0;border-radius:1.2rem;padding:1.5rem;color:var(--ink)}dialog::backdrop{background:#25194acc}
-dialog img,dialog video{width:100%;margin-top:1rem}.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}.chips li{background:var(--bg);padding:.2rem .8rem;border-radius:99px}
+dialog video{width:100%;margin-top:1rem}.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(9rem,1fr));gap:.8rem;margin-top:1rem}.shots img{width:100%;height:auto;border-radius:.7rem;border:1px solid #ddd}.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}.chips li{background:var(--bg);padding:.2rem .8rem;border-radius:99px}
 @media(max-width:700px){#menu{display:block}nav#nav{display:none;width:100%;flex-direction:column;padding-top:1rem}nav#nav.open{display:flex}section{padding-block:3.5rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

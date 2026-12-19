@@ -1,4 +1,4 @@
-# Developer portfolio — Goucem Meriem Malak
+# Developer portfolio — Meriem Malak Goucem
 A one-page portfolio to present education, skills and projects.
 
 **Features:** responsive layout, mobile menu, project details window, image placeholders, keyboard support, reduced motion.

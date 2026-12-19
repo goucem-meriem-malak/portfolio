@@ -1,11 +1,8 @@
-// Replace the "Add ..." placeholders with technologies you really use.
 const skills = {
-  "Programming languages": ["Add your languages"],
-  "Web frontend": ["Add your frontend tools"],
-  "Backend": ["Add your backend tools"],
-  "Databases": ["Add your databases"],
-  "Mobile": ["Add your mobile tools"],
-  "Desktop": ["Add your desktop tools"],
-  "AI and machine learning": ["Add your AI tools"],
-  "Tools": ["GitHub"]
+  "Mobile": ["Flutter", "Dart", "Android", "Kotlin", "Java", "React Native"],
+  "Web": ["HTML", "CSS", "JavaScript", "PHP"],
+  "Databases and backend": ["Firebase", "Supabase", "Oracle", "MySQL", "SQLite", "MongoDB", "Hive"],
+  "AI and machine learning": ["Python", "PyTorch", "Keras", "TensorFlow Lite", "scikit-learn", "XGBoost", "SHAP"],
+  "Games and desktop": ["Unity", "Flutter desktop"],
+  "Tools": ["Git", "GitHub", "Android Studio", "UML", "Merise"]
 };
