@@ -1,0 +1,2 @@
+{ "name": "developer-portfolio", "version": "1.0.0", "private": true,
+  "scripts": { "start": "python -m http.server 8000", "lint": "node --check src/app.js && node --check src/data/profile.js && node --check src/data/skills.js && node --check src/data/projects.js" } }
